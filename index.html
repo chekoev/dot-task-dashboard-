@@ -1,0 +1,55 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="dark"><title>Задачи Алана</title><style>
+:root{color-scheme:dark;--bg:#0e161c;--panel:#16242c;--edge:#2b4049;--ink:#eff7f5;--muted:#afc3c8;--mint:#8aebc9;--amber:#ffd394}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 70% 0%,#183a3a 0%,transparent 50%),var(--bg);color:var(--ink);font:1rem/1.5 system-ui,sans-serif}main{width:min(1040px,100% - 36px);margin:0 auto;padding:44px 0 50px}h1{font-size:clamp(2.2rem,7vw,4.9rem);line-height:1;letter-spacing:-.06em;margin:15px 0}.eyebrow{color:var(--mint);font-size:.9rem;font-weight:750;letter-spacing:.14em}.intro{color:var(--muted);max-width:680px}.next{display:grid;grid-template-columns:1fr auto;gap:16px;margin:25px 0;border:1px solid #467974;border-radius:18px;background:#173735;padding:20px 24px}.next strong{font-size:clamp(1.1rem,3.5vw,1.7rem);display:block}.next time{font-size:clamp(1rem,3vw,1.4rem);color:var(--mint);font-weight:700;align-self:center;text-align:right}.sub{font-size:.9rem;color:var(--muted)}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:28px 0 13px}button{font:inherit;min-height:44px;border-radius:10px;padding:7px 13px;border:1px solid var(--edge);color:var(--ink);background:#17252d;cursor:pointer}button[aria-pressed=true]{background:var(--mint);border-color:var(--mint);color:#102521;font-weight:750}a{color:var(--mint);text-underline-offset:4px}a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--mint);outline-offset:3px}section h2{margin:25px 0 10px;font-size:1.35rem}.day{margin:0 0 15px}.day h3{color:var(--muted);font-size:.95rem;margin:20px 0 9px}.event{display:grid;grid-template-columns:76px 1fr auto;gap:10px;padding:12px 14px;background:var(--panel);border:1px solid var(--edge);border-radius:12px;margin:7px 0;align-items:center}.event time{font-variant-numeric:tabular-nums;color:var(--mint);font-weight:700}.event a{color:var(--ink)}.pill{border:1px solid var(--edge);padding:3px 8px;border-radius:100px;font-size:.86rem;color:var(--muted);white-space:nowrap}.waiting{border-left:3px solid var(--amber);padding:13px 17px;background:#292821;border-radius:10px}.waiting strong{color:var(--amber)}.jobs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.job{background:var(--panel);padding:14px 16px;border:1px solid var(--edge);border-radius:12px}.job summary{cursor:pointer;font-weight:700}.job p{margin:7px 0}.foot{border-top:1px solid var(--edge);margin-top:28px;padding-top:14px;font-size:.9rem;color:var(--muted)}@media(max-width:600px){main{padding-top:23px}.jobs{grid-template-columns:1fr}.next{padding:17px 14px}.event{grid-template-columns:56px 1fr;gap:8px}.event .pill{display:none}}
+</style></head><body><main><header><div class="eyebrow">ЛИЧНЫЙ ДАШБОРД · ДУБАЙ</div><h1>Задачи Алана</h1><p class="intro">Когда Dot проверит лиды, подготовит идею или опубликует пост. Все часы по Дубаю.</p></header><div class="next" id="next"></div><nav class="filters" aria-label="Период и статус"><button data-mode="today" aria-pressed="true">Сегодня</button><button data-mode="week" aria-pressed="false">7 дней</button><button data-mode="all" aria-pressed="false">До конца месяца</button><button data-mode="hold" aria-pressed="false">Ждёт меня</button></nav><section aria-live="polite" id="results"></section><section><h2>Регулярные задачи</h2><div class="jobs" id="jobs"></div></section><p class="foot">Снимок расписания на 13 декабря 2026, 00:12 GST. Даты рассчитываются на устройстве. Дашборд не синхронизирует статусы с ChatGPT: ссылки ведут к действующим задачам и их истории запусков.</p><noscript>Для интерактивного расписания включите JavaScript или смотрите список в README репозитория.</noscript></main>
+<script type="application/json" id="seed">{"snapshot":"2026-12-13T00:12:00+04:00","jobs":[{"id":"6b1d3e214b908191b720473d602e3b3f","name":"Поиск покупателей в Threads","cat":"Лиды","desc":"Ищу открытые запросы покупателей. Готовлю ответы; сама проверка не означает отправку.","cadence":"Каждые 3 часа","schedule":"BEGIN:VEVENT\nDTSTART;X-OPENAI-RECURRENCE-ZONE=DTSTART;TZID=Asia/Dubai:20261213T010000\nRRULE:FREQ=DAILY;BYHOUR=1,4,7,10,13,16,19,22;BYMINUTE=0;BYSECOND=0\nEND:VEVENT","next":"2026-12-13T01:00:00+04:00","active":true},{"id":"6b1d77d817808191955824ba19b23f5b","name":"Идеи для съёмок","cat":"Контент","desc":"Понедельник: съёмка по пути. Четверг: локация для выходных.","cadence":"Пн и чт, 12:30","schedule":"BEGIN:VEVENT\nDTSTART;X-OPENAI-RECURRENCE-ZONE=DTSTART;TZID=Asia/Dubai:20261214T123000\nRRULE:FREQ=WEEKLY;BYDAY=MO,TH\nEND:VEVENT","next":"2026-12-14T12:30:00+04:00","active":true},{"id":"6b1d776ebfc88191b9a4f4dda7253d27","name":"Нетворкинг в ОАЭ","cat":"Нетворкинг","desc":"Ищу подходящие деловые встречи. Бронирований нет.","cadence":"Вт и пт, 12:30","schedule":"BEGIN:VEVENT\nDTSTART;X-OPENAI-RECURRENCE-ZONE=DTSTART;TZID=Asia/Dubai:20261215T123000\nRRULE:FREQ=WEEKLY;BYDAY=TU,FR\nEND:VEVENT","next":"2026-12-15T12:30:00+04:00","active":true},{"id":"6b1d3b8919408191930d905698028394","name":"Публикации в Threads","cat":"Контент","desc":"Выходит один заранее согласованный пост на каждый слот.","cadence":"По плану до 26 декабря","schedule":"BEGIN:VEVENT\nDTSTART:20261213T103000Z\nRDATE:20261213T103000Z,20261213T153000Z,20261214T083000Z,20261214T103000Z,20261214T153000Z,20261215T083000Z,20261215T103000Z,20261215T153000Z,20261216T083000Z,20261216T153000Z,20261217T083000Z,20261217T103000Z,20261217T153000Z,20261218T083000Z,20261218T153000Z,20261219T083000Z,20261219T103000Z,20261219T153000Z,20261220T083000Z,20261220T153000Z,20261221T083000Z,20261221T153000Z,20261222T083000Z,20261222T103000Z,20261222T153000Z,20261223T083000Z,20261223T153000Z,20261224T083000Z,20261224T153000Z,20261225T083000Z,20261225T153000Z,20261226T083000Z,20261226T153000Z\nEND:VEVENT","next":"2026-12-13T14:30:00+04:00","active":true}],"hold":[{"title":"Продающая карусель O1 D1STRICT","text":"Макет и подпись готовы. Нужен действующий рекламный пермит ADGM. Обзор Al Reem Island уже опубликован.","link":"https://www.adgm.com/operating-in-adgm/e-services/accessrp"}]}</script><script>
+'use strict';
+const seed=JSON.parse(document.getElementById('seed').textContent);
+const weekdays=['SU','MO','TU','WE','TH','FR','SA'];
+const gst='Asia/Dubai',dayFmt=new Intl.DateTimeFormat('en-CA',{timeZone:gst,year:'numeric',month:'2-digit',day:'2-digit'}),shortDate=new Intl.DateTimeFormat('ru-RU',{timeZone:gst,day:'numeric',month:'short'}),clock=new Intl.DateTimeFormat('ru-RU',{timeZone:gst,hour:'2-digit',minute:'2-digit',hourCycle:'h23'}),fullDate=new Intl.DateTimeFormat('ru-RU',{timeZone:gst,weekday:'long',day:'numeric',month:'long'});
+const dateKey=x=>{const p=Object.fromEntries(dayFmt.formatToParts(x).map(a=>[a.type,a.value]));return [p.year,p.month,p.day].join('-')};
+const noon=k=>Date.parse(k+'T12:00:00+04:00');
+const nday=(k,i)=>dateKey(noon(k)+i*86400000);
+const norm=s=>s.slice(0,4)+'-'+s.slice(4,6)+'-'+s.slice(6,8)+'T'+s.slice(9,11)+':'+s.slice(11,13)+':'+s.slice(13,15)+(s.endsWith('Z')?'Z':'+04:00');
+function slots(job,first,last){
+ if(!job.active)return [];
+ const lines=job.schedule.split('\n'),start=lines.find(x=>x.startsWith('DTSTART')).split(':').at(-1),fixed=lines.find(x=>x.startsWith('RDATE:')),raw=lines.find(x=>x.startsWith('RRULE:'));
+ const from=Date.parse(norm(start));
+ if(fixed){return [...new Set([start,...fixed.slice(6).split(',')])].map(x=>Date.parse(norm(x))).filter(x=>dateKey(x)>=first&&dateKey(x)<=last);}
+ const rule=Object.fromEntries(raw.slice(6).split(';').map(x=>x.split('=')));
+ const hh=(rule.BYHOUR||start.slice(9,11)).split(','),mm=rule.BYMINUTE||start.slice(11,13);
+ const out=[];
+ for(let k=first;k<=last;k=nday(k,1)){
+   if(rule.BYDAY&&!rule.BYDAY.split(',').includes(weekdays[new Date(noon(k)).getUTCDay()]))continue;
+   for(const h of hh){const t=Date.parse(k+'T'+h.padStart(2,'0')+':'+mm.padStart(2,'0')+':00+04:00');if(t>=from)out.push(t);}
+ }
+ return out;
+}
+const root=document.getElementById('results'),next=document.getElementById('next'),jobs=document.getElementById('jobs');let mode='today';
+function tag(type,txt,cls){const x=document.createElement(type);if(txt)x.textContent=txt;if(cls)x.className=cls;return x;}
+function link(h,t){const x=tag('a',t);x.href=h;x.target='_blank';x.rel='noopener noreferrer';return x;}
+const taskUrl=job=>'https://chatgpt.com/scheduled/automation/'+job.id;
+function events(first,last){
+ const out=seed.jobs.flatMap(a=>slots(a,first,last).map(t=>({t,a,name:a.name,cat:a.cat})));
+ for(const day of ['2026-12-18','2026-12-25'])if(first<=day&&day<=last){const a=seed.jobs.find(x=>x.cat==='Нетворкинг');if(a?.active){out.push({t:Date.parse(day+'T12:30:00+04:00'),a,name:'Уточнить, идёшь ли на падел завтра',cat:'Напоминание'});}}
+ return out.sort((a,b)=>a.t-b.t);
+}
+function refresh(now=Date.now()){
+ const today=dateKey(now),nextOne=events(today,nday(today,9)).find(x=>x.t>=now);
+ next.replaceChildren();
+ const desc=tag('div');desc.append(tag('div','Следующая задача','sub'),tag('strong',nextOne?.name||'Нет ближайших задач'));
+ next.append(desc);if(nextOne){const tm=tag('time',shortDate.format(nextOne.t)+' · '+clock.format(nextOne.t));tm.dateTime=new Date(nextOne.t).toISOString();next.append(tm);}
+ root.replaceChildren();
+ if(mode==='hold'){root.append(tag('h2','Ждёт твоего решения'));for(const h of seed.hold){const b=tag('div',null,'waiting');b.append(tag('strong',h.title),tag('p',h.text),link(h.link,'AccessRP'));root.append(b);}return;}
+ const n=new Date(noon(today));const monthEnd=dateKey(Date.UTC(n.getUTCFullYear(),n.getUTCMonth()+1,0,12));
+ const last=mode==='today'?today:mode==='week'?nday(today,6):monthEnd;
+ const ev=events(today,last).filter(x=>x.t>=now);
+ root.append(tag('h2',mode==='today'?'Сегодня':mode==='week'?'Ближайшие семь дней':'До конца месяца'));
+ if(!ev.length){root.append(tag('p','На этот период будущих задач по сохранённому расписанию нет.','intro'));return;}
+ let old,group;
+ for(const x of ev){const k=dateKey(x.t);if(k!==old){group=tag('div',null,'day');group.append(tag('h3',fullDate.format(x.t)));root.append(group);old=k;}
+ const el=tag('div',null,'event'),tm=tag('time',clock.format(x.t));tm.dateTime=new Date(x.t).toISOString();el.append(tm,link(taskUrl(x.a),x.name),tag('span',x.cat,'pill'));group.append(el);}
+}
+for(const job of seed.jobs){const e=tag('details',null,'job');e.append(tag('summary',job.name),tag('p',job.cadence,'sub'),tag('p',job.desc),link(taskUrl(job),'Открыть задачу в ChatGPT'));jobs.append(e);}
+for(const b of document.querySelectorAll('button[data-mode]')) b.addEventListener('click',()=>{mode=b.dataset.mode;for(const c of document.querySelectorAll('button[data-mode]'))c.setAttribute('aria-pressed',c===b?'true':'false');refresh();});
+refresh();setInterval(()=>{if(!document.hidden)refresh();},60000);
+</script></body></html>
